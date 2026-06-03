@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>메타Pro (Meta-Pro) 소개</title>
+    <style>
+        @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+
+        :root {
+            --primary-color: #1e3a8a; /* 짙은 네이비 */
+            --secondary-color: #3b82f6; /* 밝은 파랑 */
+            --bg-color: #f8fafc;
+            --text-main: #334155;
+            --text-muted: #64748b;
+            --border-color: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Pretendard', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+        }
+
+        /* 인트로 박스 영역 */
+        .intro-box {
+            background-color: #ffffff;
+            border-top: 5px solid var(--primary-color);
+            border-radius: 8px;
+            padding: 30px 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .intro-box h1 {
+            color: var(--primary-color);
+            font-size: 28px;
+            font-weight: 800;
+            margin-bottom: 15px;
+            letter-spacing: -0.5px;
+        }
+
+        .intro-box p {
+            font-size: 16px;
+            color: #475569;
+            margin-bottom: 10px;
+            word-break: keep-all;
+        }
+
+        .intro-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* 4가지 특징 그리드 영역 */
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+
+        /* 개별 특징 카드 박스 */
+        .feature-card {
+            background-color: #ffffff;
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 28px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            border-color: #cbd5e1;
+        }
+
+        .feature-card h2 {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 16px;
+            padding-bottom: 12px;
+            border-bottom: 1px dashed #cbd5e1;
+            line-height: 1.4;
+            word-break: keep-all;
+        }
+
+        .feature-card p {
+            font-size: 14.5px;
+            color: var(--text-main);
+            word-break: keep-all;
+        }
+
+        /* 강조 태그 및 텍스트 스타일 */
+        .highlight {
+            background-color: #eff6ff;
+            color: var(--secondary-color);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: 700;
+        }
+
+        .badge-group {
+            display: flex;
+            gap: 6px;
+            margin: 12px 0;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            background-color: var(--text-main);
+            color: #ffffff;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 4px 10px;
+            border-radius: 20px;
+        }
+
+        .badge.blue { background-color: var(--primary-color); }
+        .badge.orange { background-color: #f59e0b; }
+        .badge.red { background-color: #ef4444; }
+        .badge.gray { background-color: #64748b; }
+
+        .strong-text {
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        /* 반응형 설정 */
+        @media (max-width: 768px) {
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+            .intro-box {
+                padding: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header class="intro-box">
+            <h1>메타Pro (Meta-Pro)</h1>
+            <p>수능 모의고사 성적표의 단순한 점수를 넘어, 학생이 <b>'아는 것'</b>과 <b>'모르는 것'</b>을 정확히 구분(메타인지)하도록 돕는 국내 유일의 수능 모의고사 정밀 진단 플랫폼입니다.</p>
+            <p>내가 안다고 느끼지만 막상 남에게 설명할 수는 없는 <span class="highlight">'가짜 지식'의 함정</span>을 찾아내어, 수험생의 숨겨진 리스크를 제거하고 잠재력을 발굴하는 것을 목표로 합니다. 메타Pro의 핵심적인 특징과 기능은 다음과 같습니다.</p>
+        </header>
+
+        <div class="features-grid">
+            
+            <article class="feature-card">
+                <h2>1. 아는 것과 모르는 것의 5단계 심층 분류</h2>
+                <div class="badge-group">
+                    <span class="badge blue">확 (확실히 앎)</span>
+                    <span class="badge">찍 (찍음)</span>
+                    <span class="badge orange">시 (시간 부족)</span>
+                    <span class="badge red">실 (실수)</span>
+                    <span class="badge gray">모 (모름)</span>
+                </div>
+                <p>모의고사를 치르고 나면 모든 문항을 단순히 맞고 틀림으로 채점하지 않고, 철저히 5가지 항목으로 분류합니다.</p>
+                <br>
+                <p><span class="strong-text">확실히 아는 문제(확)</span>는 정답은 물론 오답 선지가 왜 틀렸는지까지 말로 설명할 수 있어야 인정됩니다. 이를 통해 운으로 맞춘 점수(찍)나 고질적인 단순 실수(실)를 시각화하여, 불필요한 공부를 줄이고 진짜 시간을 투자해야 할 취약 영역이 어디인지 명확하게 짚어냅니다.</p>
+            </article>
+
+            <article class="feature-card">
+                <h2>2. 문항별 틀린 원인 및 과목/영역별 정밀 해부</h2>
+                <p>단순히 틀렸다는 사실을 넘어, 오답을 유발한 <b>근본적인 원인</b>을 해부합니다.</p>
+                <br>
+                <p>예를 들어 국어 과목에서 오답의 원인이 <span class="highlight">'개념어/어휘 부족'</span>인지, <span class="highlight">'단락 간 연결 이해 부족'</span>인지, <span class="highlight">'시간 부족'</span>인지 구체적으로 파악합니다. 또한, 과목 내에서도 어떤 세부 영역(예: 독서 vs 문학)이 취약한지, 수학의 경우 3점과 4점 등 배점별로 어떤 단계의 문제를 맞히고 있는지 다각도로 분석합니다.</p>
+            </article>
+
+            <article class="feature-card">
+                <h2>3. 공부 동기를 부여하는 3단계 목표 점수 시각화</h2>
+                <p>막연한 목표 대신, 학생의 자기효능감을 높이기 위해 현실적이고 구체적인 3단계 목표 점수를 시각화하여 제공합니다.</p>
+                <div class="badge-group">
+                    <span class="badge blue">P점수</span>
+                    <span class="badge blue">메타A점수</span>
+                    <span class="badge blue">메타A+점수</span>
+                </div>
+                <p>확실히 알아서 맞출 수 있는 기본 점수(<span class="strong-text">P점수</span>)부터, 실수와 시간 부족을 통제해 얻을 수 있는 점수(<span class="strong-text">메타A</span>), 그리고 모르는 영역을 집중 공략해 최종적으로 달성할 수 있는 최대 점수(<span class="strong-text">메타A+</span>)를 수치화하여 뚜렷한 목표 의식을 심어줍니다.</p>
+            </article>
+
+            <article class="feature-card">
+                <h2>4. 4페이지 분량의 맞춤형 분석 보고서 및 전문가 코칭</h2>
+                <p>분석이 끝나면 총 4페이지 분량의 시각화된 모의고사 분석 보고서가 제공됩니다.</p>
+                <br>
+                <p>학원과 멘토는 이 객관적인 데이터를 바탕으로 학생과 상담하며, 목표 대학 진학을 위한 로드맵을 그리고 <span class="strong-text">현재 수준 및 약점에 가장 완벽하게 들어맞는 인터넷 강의(인강), 교재, 과목별 학습법을 1:1로 맞춤 처방(솔루션)</span>하게 됩니다.</p>
+            </article>
+
+        </div>
+    </div>
+
+</body>
+</html>
